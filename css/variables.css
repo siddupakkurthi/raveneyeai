@@ -1,0 +1,35 @@
+:root {
+  /* Colors */
+  --bg-base: #0a0c10;
+  --bg-surface: #10141c;
+  --bg-elevated: #161b26;
+  
+  --accent-cyan: #00d4ff;
+  --accent-green: #00ff88;
+  --accent-red: #ff3b3b;
+  --accent-amber: #ffb347;
+  
+  --border-dim: #1e2535;
+  --border-glow: #00d4ff33;
+  
+  --text-primary: #e8eaf0;
+  --text-muted: #6b7a99;
+  --text-dim: #3a4459;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing & Sizes */
+  --base-size: 15px;
+  --card-padding: 24px;
+  --section-gap: 48px;
+  --component-gap: 16px;
+  --panel-gap: 20px;
+  
+  /* Radii */
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
